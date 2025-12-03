@@ -1,0 +1,58 @@
+/* ============================
+   NAVBAR
+   ============================ */
+
+:root {
+  --blue: #246bfd;
+  --white: #fff;
+}
+
+.navbar {
+  background: var(--blue);
+  color: var(--white);
+  padding: 12px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.nav-brand {
+  font-size: 22px;
+  font-weight: bold;
+  color: var(--white);
+  text-decoration: none;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-link {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+.logout-btn {
+  background: var(--white);
+  color: var(--blue);
+  padding: 7px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #e6e6e6;
+}
+
+.user-info {
+  font-weight: 500;
+}

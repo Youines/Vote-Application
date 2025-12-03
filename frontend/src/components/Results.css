@@ -1,0 +1,78 @@
+/* ============================
+   RESULTS PAGE
+   ============================ */
+
+:root {
+  --blue: #246bfd;
+  --white: #fff;
+  --light: #f5f6fa;
+}
+
+.results-container {
+  width: 90%;
+  max-width: 900px;
+  margin: 40px auto;
+  background: var(--white);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.results-container h2 {
+  text-align: center;
+  color: var(--blue);
+}
+
+.stats {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.result-item {
+  padding: 15px;
+  border-radius: 10px;
+  background: var(--light);
+  border-left: 8px solid var(--blue);
+}
+
+.result-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.color-indicator {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+}
+
+.votes-info {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.progress-bar-container {
+  background: #ddd;
+  height: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  text-align: center;
+  color: var(--white);
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

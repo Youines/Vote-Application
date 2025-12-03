@@ -1,0 +1,185 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+body {
+  background: #f5f7fb;
+}
+
+/* APP STRUCTURE */
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* CONTAINER PRINCIPAL DES PAGES */
+.container {
+  width: 100%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  height: 60px;
+  background: white;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  padding: 0 25px;
+  
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar .logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.navbar .links {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #1e293b;
+  font-weight: 500;
+}
+
+.navbar button {
+  padding: 8px 14px;
+  border: none;
+  background: #ef4444;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.navbar button:hover {
+  background: #dc2626;
+}
+
+/* FORMULAIRES LOGIN / REGISTER */
+.form-container {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
+  max-width: 420px;
+  margin: auto;
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 18px;
+  color: #1e293b;
+}
+
+.form-container label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.form-container input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+}
+
+.form-container input:focus {
+  border-color: #2563eb;
+  outline: none;
+}
+
+/* BOUTON FORM */
+.btn-primary {
+  width: 100%;
+  padding: 10px;
+  background: #2563eb;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.btn-primary:hover {
+  background: #1e40af;
+}
+
+/* VOTING PAGE */
+.vote-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  margin-bottom: 18px;
+}
+
+.vote-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.vote-card button {
+  padding: 8px 12px;
+  background: #10b981;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.vote-card button:hover {
+  background: #059669;
+}
+
+/* RESULTS */
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.results-table th,
+.results-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.results-table th {
+  background: #f1f5f9;
+  font-weight: 700;
+}
+
+/* RESPONSIVE */
+@media(max-width: 600px) {
+  .container {
+    margin-top: 20px;
+    padding: 15px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+    gap: 10px;
+  }
+}
